@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>Zephyr Courier: Aurora Run</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background: #101736;
+    font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+    -webkit-user-select: none;
+    user-select: none;
+    touch-action: none;
+  }
+  #game {
+    display: block;
+    position: fixed;
+    inset: 0;
+    cursor: crosshair;
+  }
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Zephyr Courier flight game canvas"></canvas>
+<p class="sr-only">
+  Zephyr Courier: Aurora Run. A dusk mail-flight game: thread twelve
+  glowing rings around an island archipelago under the aurora, gather
+  stars, dodge storm cells, and land on the island runway.
+  Arrow keys or A and D steer, W and S control the throttle,
+  Space boosts, Escape pauses, M mutes.
+</p>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
